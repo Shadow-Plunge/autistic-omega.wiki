@@ -5,5 +5,5 @@ Autistic Omega is a sub mod for Mental Omega mod, which gathers up assets from a
 ### 2) Where can I download the mod?
 Here or an google link for now / Subject to change.
 ### 3) Is there a community for AO - Autistic Omega?
-Yes, we have our own discord server.
+Yes, we have our own [discord](https://discord.gg/JN5bw33kMY) server.
 
